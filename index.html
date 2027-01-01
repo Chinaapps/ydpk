@@ -38,7 +38,7 @@
       <a href="#changelog">更新日志</a>
       <a href="#faq">常见问题</a>
     </nav>
-    <a class="nav-cta" id="navDownload" href="https://aka.doubaocdn.com/s/VhBWGQVxeH" rel="noopener">下载 APK</a>
+    <a class="nav-cta" id="navDownload" href="https://aka.doubaocdn.com/s/qKR4SJStPz" rel="noopener">下载 APK</a>
     <button class="nav-toggle" id="navToggle" aria-label="展开菜单" aria-expanded="false">
       <span></span><span></span>
     </button>
@@ -51,7 +51,7 @@
     <div class="hero-copy">
       <div class="eyebrow reveal">
         <span class="pulse-dot"></span>
-        已发布 <b id="heroVer">v21</b>
+        已发布 <b id="heroVer">v22</b>
         <span class="sep">/</span>
         <span id="heroDate">2027-01-01</span>
       </div>
@@ -256,7 +256,7 @@
         <div class="dp-top">
           <img src="assets/icon.png" alt="原地跑酷图标" width="64" height="64">
           <div>
-            <h3>原地跑酷 <span class="v-pill" id="verBadge">v21</span></h3>
+            <h3>原地跑酷 <span class="v-pill" id="verBadge">v22</span></h3>
             <p id="baseGame">地铁跑酷 2.68.0（乐逗版）</p>
           </div>
         </div>
@@ -277,7 +277,7 @@
       <div class="dp-action">
         <a class="btn btn-primary btn-xl" id="btnDownloadMain" href="https://aka.doubaocdn.com/s/VhBWGQVxeH" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
-          下载 <span id="dlFileName">原地跑酷_v21.apk</span>
+          下载 <span id="dlFileName">原地跑酷_v22.apk</span>
         </a>
         <button class="btn btn-ghost btn-xl" id="btnBackup2" type="button" aria-haspopup="dialog" aria-controls="backupModal">
           打不开？换线路下载
@@ -298,6 +298,18 @@
       <h2 class="sec-title">更新<span class="grad-text">日志</span></h2>
     </header>
     <div class="timeline" id="changelogList">
+      <article class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-head"><span class="tl-ver">v22</span><time>2027-01-01</time></div>
+          <ul>
+            <li>皮肤模型替换：小黑 → 「空」（金发旅行者，正脸朝前，比例按游戏骨架重定向）</li>
+            <li>皮肤模型替换：琪琪 → 「七七」（紫发小僵尸，正脸朝前，头不再翻转，帽子/符咒/衣服贴图全套）</li>
+            <li>修复资源版本清单 JSON 损坏：此前清单少一个逗号导致解析失败，改了包也常被旧缓存盖回原版；现已改成合法 JSON 并提升改动资源的版本号</li>
+            <li>其余同 v21：列车红轿子涂鸦、兑换码「猪妞牛逼六六六」获奖界面、结算非法数值拦截解除</li>
+          </ul>
+        </div>
+      </article>
       <article class="tl-item reveal">
         <div class="tl-dot"></div>
         <div class="tl-card">
@@ -411,12 +423,12 @@
     <div class="opt-list">
       <a class="opt" href="https://aka.doubaocdn.com/s/VhBWGQVxeH" rel="noopener" data-link="primary">
         <span class="opt-idx">A</span>
-        <span class="opt-main"><strong>主线路（推荐）</strong><span>原地跑酷_v21.apk</span></span>
+        <span class="opt-main"><strong>主线路（推荐）</strong><span>原地跑酷_v22.apk</span></span>
         <span class="opt-go">前往</span>
       </a>
       <a class="opt" href="https://aka.doubaocdn.com/s/6m80VfgABb" rel="noopener" data-link="backup">
         <span class="opt-idx">B</span>
-        <span class="opt-main"><strong>备用线路</strong><span>原地跑酷_v21.apk</span></span>
+        <span class="opt-main"><strong>备用线路</strong><span>原地跑酷_v22.apk</span></span>
         <span class="opt-go">前往</span>
       </a>
       <a class="opt" href="https://github.com/Chinaapps/ydpk" target="_blank" rel="noopener" data-link="repo">
@@ -439,20 +451,19 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script id="versionFallback" type="application/json">
-{
+<script id="versionFallback" type="application/json">{
   "name": "原地跑酷",
-  "version": "v21",
+  "version": "v22",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
   "package": "com.Genshin.surf.Zhuniu",
   "date": "2027-01-01",
-  "size": "56.1 MB",
+  "size": "57.7 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/VhBWGQVxeH",
-    "backup": "https://aka.doubaocdn.com/s/6m80VfgABb",
+    "primary": "https://aka.doubaocdn.com/s/qKR4SJStPz",
+    "backup": "https://aka.doubaocdn.com/s/VhBWGQVxeH",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
@@ -482,6 +493,16 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v22",
+      "date": "2027-01-01",
+      "items": [
+        "皮肤模型替换：小黑 →「空」（金发旅行者，正脸朝前、比例按游戏骨架重定向，不会背对镜头）",
+        "皮肤模型替换：琪琪 →「七七」（紫色小僵尸，正脸朝前、头不再翻转，帽子/符咒/衣服贴图全套）",
+        "修复资源版本清单（ShippedAssetBundlesManifest）JSON 损坏：此前清单少逗号导致解析失败，改了包也常被旧缓存盖回原版；现已改成合法 JSON 并给改动过的资源提升版本号",
+        "其余同 v21：列车红轿子涂鸦、兑换码「猪妞牛逼六六六」获奖界面、结算非法数值拦截解除"
+      ]
+    },
     {
       "version": "v21",
       "date": "2027-01-01",
@@ -616,8 +637,7 @@
       ]
     }
   ]
-}
-</script>
+}</script>
 <script src="script.js"></script>
 </body>
 </html>

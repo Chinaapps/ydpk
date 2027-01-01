@@ -1,16 +1,16 @@
 {
   "name": "原地跑酷",
-  "version": "v21",
+  "version": "v22",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
   "package": "com.Genshin.surf.Zhuniu",
   "date": "2027-01-01",
-  "size": "56.1 MB",
+  "size": "57.7 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/VhBWGQVxeH",
-    "backup": "https://aka.doubaocdn.com/s/6m80VfgABb",
+    "primary": "https://aka.doubaocdn.com/s/qKR4SJStPz",
+    "backup": "https://aka.doubaocdn.com/s/VhBWGQVxeH",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
@@ -40,6 +40,16 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v22",
+      "date": "2027-01-01",
+      "items": [
+        "皮肤模型替换：小黑 →「空」（金发旅行者，正脸朝前、比例按游戏骨架重定向，不会背对镜头）",
+        "皮肤模型替换：琪琪 →「七七」（紫色小僵尸，正脸朝前、头不再翻转，帽子/符咒/衣服贴图全套）",
+        "修复资源版本清单（ShippedAssetBundlesManifest）JSON 损坏：此前清单少逗号导致解析失败，改了包也常被旧缓存盖回原版；现已改成合法 JSON 并给改动过的资源提升版本号",
+        "其余同 v21：列车红轿子涂鸦、兑换码「猪妞牛逼六六六」获奖界面、结算非法数值拦截解除"
+      ]
+    },
     {
       "version": "v21",
       "date": "2027-01-01",
