@@ -1,6 +1,6 @@
 {
   "name": "原地跑酷",
-  "version": "v17",
+  "version": "v18",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
@@ -9,14 +9,14 @@
   "size": "55.9 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/6YlABeg8tt",
+    "primary": "https://aka.doubaocdn.com/s/1BuZkRKisQ",
     "backup": "https://aka.doubaocdn.com/s/6m80VfgABb",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
     {
-      "label": "账号页",
-      "value": "昵称 猪妞宫翼 · ID ks@zhuniu67 · 自定义头像"
+      "label": "兑换码",
+      "value": "点一下直接到账 10 亿金币 + 全角色材料"
     },
     {
       "label": "光界力滑板",
@@ -28,7 +28,7 @@
     },
     {
       "label": "金币 / 钥匙",
-      "value": "只增不减"
+      "value": "只增不减（上限 10 亿）"
     },
     {
       "label": "滑板宽度",
@@ -40,6 +40,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v18",
+      "date": "2027-01-01",
+      "items": [
+        "「我的账号 → 兑换码」点一下直接到账：金币拉满到 10 亿，并一次性补齐所有需要收集物品解锁的角色材料（琪琪、小黑、钉子、青青等）",
+        "进入游戏时顶部的「绑定失败 请重试」提示已彻底去掉",
+        "账号页头像重新调色：饱和度与对比度提高，不再发灰",
+        "杰克脸部贴图经校验与原版逐字节一致（原版卡通脸）",
+        "其余与 v17 一致：昵称 猪妞宫翼、ID ks@zhuniu67、光界力滑板自发光、无限跳跃、永久不死、金币钥匙只增不减、滑板变窄、满幅涂鸦"
+      ]
+    },
     {
       "version": "v17",
       "date": "2027-01-01",
