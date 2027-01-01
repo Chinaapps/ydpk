@@ -1,16 +1,16 @@
 {
   "name": "原地跑酷",
-  "version": "v22",
+  "version": "v23",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
   "package": "com.Genshin.surf.Zhuniu",
   "date": "2027-01-01",
-  "size": "57.7 MB",
+  "size": "59.7 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/qKR4SJStPz",
-    "backup": "https://aka.doubaocdn.com/s/VhBWGQVxeH",
+    "primary": "https://aka.doubaocdn.com/s/9mHSDixiqB",
+    "backup": "https://aka.doubaocdn.com/s/qKR4SJStPz",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
@@ -40,6 +40,15 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v23",
+      "date": "2027-01-01",
+      "items": [
+        "修好贴图错位：PMX 的 UV 是上到下、Unity 是下到上，v22 漏了一次翻转，导致身上全是乱码灰块（七七的腿、空的上衣都花了）",
+        "空（小黑）与七七（琪琪）现在贴图正确：七七紫帽蓝衣白丝袜，空金发披风黑靴",
+        "其余同 v22"
+      ]
+    },
     {
       "version": "v22",
       "date": "2027-01-01",
