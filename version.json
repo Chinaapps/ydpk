@@ -1,6 +1,6 @@
 {
   "name": "原地跑酷",
-  "version": "v12",
+  "version": "v13",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
@@ -9,14 +9,14 @@
   "size": "54.9 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/Ixz7prHPs6",
+    "primary": "https://aka.doubaocdn.com/s/ckeYaYNIe8",
     "backup": "https://aka.doubaocdn.com/s/6m80VfgABb",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
     {
       "label": "光界力滑板",
-      "value": "4109 金币 · 全能力 · 炫彩"
+      "value": "4109 金币 · 纯白发光 · 全能力+无限跳跃"
     },
     {
       "label": "死亡判定",
@@ -36,6 +36,16 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v13",
+      "date": "2027-01-01",
+      "items": [
+        "光界力滑板改为纯白发光材质，怪兽滑板恢复原样（不再被染色）",
+        "光界力滑板新增无限跳跃：滑板期间可连续无限跳",
+        "修正全能力判定的一个分支错误，全部滑板能力现在只在光界力滑板上生效",
+        "保留：开始游戏修复、永久不死、金币钥匙只增不减、滑板变窄钻车缝"
+      ]
+    },
     {
       "version": "v12",
       "date": "2027-01-01",
