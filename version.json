@@ -1,6 +1,6 @@
 {
   "name": "原地跑酷",
-  "version": "v24",
+  "version": "v25",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
@@ -9,8 +9,8 @@
   "size": "57.3 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/HiDilSyy7S",
-    "backup": "https://aka.doubaocdn.com/s/SpiMy4vzts",
+    "primary": "https://aka.doubaocdn.com/s/CfKt6pZEbV",
+    "backup": "https://aka.doubaocdn.com/s/g8QDAbdeOu",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
@@ -40,6 +40,16 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v25",
+      "date": "2027-01-01",
+      "items": [
+        "版本号终于改了：应用详情页显示 25.0.0（之前一直是 2.68.0）",
+        "修掉角色选择/游戏中多出来的白色/肉色大块贴片：那是原版「服装」部件（ExtraMesh）用着旧 UV 套上了新图集，已把 6 个服装包（小黑/琪琪各 3 套）的附加网格清掉",
+        "重新分配了衣服/围巾/披风/头发的骨骼归属：不再被手臂或腿拽着走，动态下不撕裂",
+        "体积保持 57.3 MB"
+      ]
+    },
     {
       "version": "v24",
       "date": "2027-01-01",
