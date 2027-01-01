@@ -1,22 +1,22 @@
 {
   "name": "原地跑酷",
-  "version": "v11",
+  "version": "v12",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
   "package": "com.idreamsky.subwaysurf.google",
   "date": "2027-01-01",
-  "size": "55.0 MB",
+  "size": "54.9 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/6uINs5D48H",
+    "primary": "https://aka.doubaocdn.com/s/Ixz7prHPs6",
     "backup": "https://aka.doubaocdn.com/s/6m80VfgABb",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
     {
       "label": "光界力滑板",
-      "value": "4109 金币 · 全能力"
+      "value": "4109 金币 · 全能力 · 炫彩"
     },
     {
       "label": "死亡判定",
@@ -36,6 +36,15 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v12",
+      "date": "2027-01-01",
+      "items": [
+        "「光界力滑板」升级为炫彩（彩虹渐变）材质",
+        "保留 v11 的开始游戏修复与全能力、4109 金币价格",
+        "保留：永久不死、金币钥匙只增不减、滑板变窄钻车缝、科比脸、满幅涂鸦"
+      ]
+    },
     {
       "version": "v11",
       "date": "2027-01-01",
