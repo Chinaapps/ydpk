@@ -1,15 +1,15 @@
 {
   "name": "原地跑酷",
-  "version": "v14",
+  "version": "v15",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
-  "package": "com.idreamsky.subwaysurf.google",
+  "package": "com.Genshin.surf.Zhuniu",
   "date": "2027-01-01",
-  "size": "54.9 MB",
+  "size": "54.7 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/0DLVzIA9AP",
+    "primary": "https://aka.doubaocdn.com/s/U7kMUrmGRO",
     "backup": "https://aka.doubaocdn.com/s/6m80VfgABb",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
@@ -36,6 +36,14 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v15",
+      "date": "2027-01-01",
+      "items": [
+        "杰克脸部贴图还原为原版卡通脸（科比照片脸已撤下）",
+        "其余内容与 v14 一致：光界力滑板自发光、无限跳跃、包名 com.Genshin.surf.Zhuniu、永久不死、金币钥匙只增不减、滑板变窄、满幅涂鸦"
+      ]
+    },
     {
       "version": "v14",
       "date": "2027-01-01",

@@ -13,7 +13,7 @@ index.html            首页：首屏 + Canvas 小游戏 / 魔改特性 / 原版
 style.css             暗色竞技场设计系统、玻璃拟态、响应式布局、动画
 script.js             Canvas 跑酷小游戏、version.json 渲染、对比开关、FAQ、弹窗、灯箱、Toast、滚动出现
 version.json          版本信息唯一数据源（版本号 / 日期 / 大小 / 下载链接 / 亮点 / 更新日志）
-assets/               猪妞图标、满幅涂鸦、脸部贴图、金币贴图（真实贴图 PNG）
+assets/               猪妞图标、满幅涂鸦、金币贴图（真实贴图 PNG）
 .github/workflows/pages.yml   GitHub Pages 自动部署工作流
 ```
 
