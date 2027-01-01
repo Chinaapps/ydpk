@@ -1,19 +1,23 @@
 {
   "name": "原地跑酷",
-  "version": "v27",
+  "version": "v28",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
   "package": "com.Genshin.surf.Zhuniu",
   "date": "2027-01-01",
-  "size": "58.7 MB",
+  "size": "74.8 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/aDR86m2mAP",
-    "backup": "https://aka.doubaocdn.com/s/hgDqj4P0hS",
+    "primary": "https://aka.doubaocdn.com/s/bVk6BWzPVK",
+    "backup": "https://aka.doubaocdn.com/s/aDR86m2mAP",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
+    {
+      "label": "8 个新角色模型",
+      "value": "荒泷一斗 / 魈 / 莱欧斯利 / 桑多涅 / 达妮卡 / 哥伦比娅 / 夏洛蒂 / 瓦雷莎"
+    },
     {
       "label": "兑换码",
       "value": "输入「猪妞牛逼六六六」→ 炫彩获奖界面 + 10 亿金币 + 全角色"
@@ -36,10 +40,21 @@
     },
     {
       "label": "涂鸦",
-      "value": "满幅无边框"
+      "value": "满幅无边框（资源清单已修复，真正生效）"
     }
   ],
   "changelog": [
+    {
+      "version": "v28",
+      "date": "2027-01-01",
+      "items": [
+        "角色模型大换血：钉子→荒泷一斗、吕小布→莱欧斯利、老孙→魈、机器人→桑多涅、科罗娜→达妮卡、嫦娥→哥伦比娅（戴眼罩版）、芙蕾雅→夏洛蒂、小牙仔→瓦雷莎（去掉脚边汉堡）",
+        "8 个角色名字直接用模型名：荒泷一斗 / 莱欧斯利 / 魈 / 桑多涅 / 达妮卡 / 哥伦比娅 / 夏洛蒂 / 瓦雷莎（选角页、收集品提示同步）",
+        "修掉资源版本清单的老毛病：安卓端实际读取的那份清单 JSON 少一个逗号一直解析失败（以前改的是编辑器那份），所以涂鸦、服装、模型改动经常被旧缓存盖回去；这次三份清单全部改成合法 JSON 并提升版本号，满幅列车涂鸦和全部新模型才会真正加载",
+        "体积压缩：整包用 zopfli 重新压缩",
+        "版本号 28.0.0 / 版本代码 28000，可直接覆盖安装"
+      ]
+    },
     {
       "version": "v27",
       "date": "2027-01-01",
