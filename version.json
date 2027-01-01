@@ -1,16 +1,16 @@
 {
   "name": "原地跑酷",
-  "version": "v23",
+  "version": "v24",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
   "package": "com.Genshin.surf.Zhuniu",
   "date": "2027-01-01",
-  "size": "59.7 MB",
+  "size": "57.3 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/9mHSDixiqB",
-    "backup": "https://aka.doubaocdn.com/s/qKR4SJStPz",
+    "primary": "https://aka.doubaocdn.com/s/HiDilSyy7S",
+    "backup": "https://aka.doubaocdn.com/s/SpiMy4vzts",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
@@ -40,6 +40,15 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v24",
+      "date": "2027-01-01",
+      "items": [
+        "体积压缩：两张角色贴图从 2048 改回 1024（省约 2.5 MB），整包重新 zip -9 压缩，安装包从 59.7 MB 降到 57.3 MB",
+        "模型与贴图同 v23（七七 / 空 已修正贴图），清晰度用肉眼看不出差别",
+        "修正资源清单写入文件名，改动的 4 个资源包版本号升到 3，确保手机能拿到新资源"
+      ]
+    },
     {
       "version": "v23",
       "date": "2027-01-01",

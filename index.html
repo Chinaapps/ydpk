@@ -38,7 +38,7 @@
       <a href="#changelog">更新日志</a>
       <a href="#faq">常见问题</a>
     </nav>
-    <a class="nav-cta" id="navDownload" href="https://aka.doubaocdn.com/s/9mHSDixiqB" rel="noopener">下载 APK</a>
+    <a class="nav-cta" id="navDownload" href="https://aka.doubaocdn.com/s/HiDilSyy7S" rel="noopener">下载 APK</a>
     <button class="nav-toggle" id="navToggle" aria-label="展开菜单" aria-expanded="false">
       <span></span><span></span>
     </button>
@@ -51,7 +51,7 @@
     <div class="hero-copy">
       <div class="eyebrow reveal">
         <span class="pulse-dot"></span>
-        已发布 <b id="heroVer">v23</b>
+        已发布 <b id="heroVer">v24</b>
         <span class="sep">/</span>
         <span id="heroDate">2027-01-01</span>
       </div>
@@ -256,7 +256,7 @@
         <div class="dp-top">
           <img src="assets/icon.png" alt="原地跑酷图标" width="64" height="64">
           <div>
-            <h3>原地跑酷 <span class="v-pill" id="verBadge">v23</span></h3>
+            <h3>原地跑酷 <span class="v-pill" id="verBadge">v24</span></h3>
             <p id="baseGame">地铁跑酷 2.68.0（乐逗版）</p>
           </div>
         </div>
@@ -277,7 +277,7 @@
       <div class="dp-action">
         <a class="btn btn-primary btn-xl" id="btnDownloadMain" href="https://aka.doubaocdn.com/s/VhBWGQVxeH" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
-          下载 <span id="dlFileName">原地跑酷_v23.apk</span>
+          下载 <span id="dlFileName">原地跑酷_v24.apk</span>
         </a>
         <button class="btn btn-ghost btn-xl" id="btnBackup2" type="button" aria-haspopup="dialog" aria-controls="backupModal">
           打不开？换线路下载
@@ -298,6 +298,17 @@
       <h2 class="sec-title">更新<span class="grad-text">日志</span></h2>
     </header>
     <div class="timeline" id="changelogList">
+      <article class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-head"><span class="tl-ver">v24</span><time>2027-01-01</time></div>
+          <ul>
+            <li>体积压缩：角色贴图 2048 → 1024，整包 zip -9 重压，安装包回到 57.3 MB</li>
+            <li>模型与贴图同 v23（七七 / 空 贴图正确）</li>
+            <li>资源清单版本号提升到 3，确保新资源不被旧缓存顶掉</li>
+          </ul>
+        </div>
+      </article>
       <article class="tl-item reveal">
         <div class="tl-dot"></div>
         <div class="tl-card">
@@ -434,12 +445,12 @@
     <div class="opt-list">
       <a class="opt" href="https://aka.doubaocdn.com/s/VhBWGQVxeH" rel="noopener" data-link="primary">
         <span class="opt-idx">A</span>
-        <span class="opt-main"><strong>主线路（推荐）</strong><span>原地跑酷_v23.apk</span></span>
+        <span class="opt-main"><strong>主线路（推荐）</strong><span>原地跑酷_v24.apk</span></span>
         <span class="opt-go">前往</span>
       </a>
       <a class="opt" href="https://aka.doubaocdn.com/s/6m80VfgABb" rel="noopener" data-link="backup">
         <span class="opt-idx">B</span>
-        <span class="opt-main"><strong>备用线路</strong><span>原地跑酷_v23.apk</span></span>
+        <span class="opt-main"><strong>备用线路</strong><span>原地跑酷_v24.apk</span></span>
         <span class="opt-go">前往</span>
       </a>
       <a class="opt" href="https://github.com/Chinaapps/ydpk" target="_blank" rel="noopener" data-link="repo">
@@ -464,17 +475,17 @@
 
 <script id="versionFallback" type="application/json">{
   "name": "原地跑酷",
-  "version": "v23",
+  "version": "v24",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
   "package": "com.Genshin.surf.Zhuniu",
   "date": "2027-01-01",
-  "size": "59.7 MB",
+  "size": "57.3 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/9mHSDixiqB",
-    "backup": "https://aka.doubaocdn.com/s/qKR4SJStPz",
+    "primary": "https://aka.doubaocdn.com/s/HiDilSyy7S",
+    "backup": "https://aka.doubaocdn.com/s/SpiMy4vzts",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
@@ -504,6 +515,15 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v24",
+      "date": "2027-01-01",
+      "items": [
+        "体积压缩：两张角色贴图从 2048 改回 1024（省约 2.5 MB），整包重新 zip -9 压缩，安装包从 59.7 MB 降到 57.3 MB",
+        "模型与贴图同 v23（七七 / 空 已修正贴图），清晰度用肉眼看不出差别",
+        "修正资源清单写入文件名，改动的 4 个资源包版本号升到 3，确保手机能拿到新资源"
+      ]
+    },
     {
       "version": "v23",
       "date": "2027-01-01",
