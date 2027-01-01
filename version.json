@@ -1,6 +1,6 @@
 {
   "name": "原地跑酷",
-  "version": "v19",
+  "version": "v20",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
@@ -9,7 +9,7 @@
   "size": "55.9 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/F1Wr6pb5g7",
+    "primary": "https://aka.doubaocdn.com/s/BeVCLJ6T8M",
     "backup": "https://aka.doubaocdn.com/s/6m80VfgABb",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
@@ -40,6 +40,15 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v20",
+      "date": "2027-01-01",
+      "items": [
+        "恢复「列车涂鸦满幅」：列车贴图重新换上红轿子涂鸦并铺满整车（此前重建 sharedassets1 时该列车资源包漏带，被原版盖回）",
+        "兑换码：在「我的账号 → 兑换码」输入「猪妞牛逼六六六」点确定 → 10 亿金币 + 所有需收集物品解锁的角色材料（琪琪、小黑、钉子、青青等）",
+        "进入游戏不再弹「绑定失败 请重试」；账号头像提饱和度不再发灰；其余同 v18/v19"
+      ]
+    },
     {
       "version": "v19",
       "date": "2027-01-01",
