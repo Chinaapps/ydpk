@@ -1,6 +1,6 @@
 {
   "name": "原地跑酷",
-  "version": "v9",
+  "version": "v10",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
@@ -9,17 +9,37 @@
   "size": "57.6 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/BjsDKd58F6",
-    "backup": "https://aka.doubaocdn.com/s/BvC2i6EBWI",
+    "primary": "https://aka.doubaocdn.com/s/RNUWUSZBSD",
+    "backup": "https://aka.doubaocdn.com/s/6m80VfgABb",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
-    { "label": "死亡判定", "value": "已关闭" },
-    { "label": "金币 / 钥匙", "value": "只增不减" },
-    { "label": "滑板宽度", "value": "0.35×" },
-    { "label": "涂鸦", "value": "满幅无边框" }
+    {
+      "label": "死亡判定",
+      "value": "已关闭"
+    },
+    {
+      "label": "金币 / 钥匙",
+      "value": "只增不减"
+    },
+    {
+      "label": "滑板宽度",
+      "value": "0.35×"
+    },
+    {
+      "label": "涂鸦",
+      "value": "满幅无边框"
+    }
   ],
   "changelog": [
+    {
+      "version": "v10",
+      "date": "2027-01-01",
+      "items": [
+        "修复点击「开始游戏」闪退（开局 HardReset 时空引用保护）",
+        "保留滑板变窄钻车缝、永久不死、金币钥匙只增不减、科比脸、满幅涂鸦"
+      ]
+    },
     {
       "version": "v9",
       "date": "2027-01-01",
