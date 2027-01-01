@@ -1,19 +1,23 @@
 {
   "name": "原地跑酷",
-  "version": "v15",
+  "version": "v16",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
   "package": "com.Genshin.surf.Zhuniu",
   "date": "2027-01-01",
-  "size": "54.7 MB",
+  "size": "55.9 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/U7kMUrmGRO",
+    "primary": "https://aka.doubaocdn.com/s/SFn7N5zuOh",
     "backup": "https://aka.doubaocdn.com/s/6m80VfgABb",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
+    {
+      "label": "账号头像",
+      "value": "我的账号 HUD 同步 · 自定义头像"
+    },
     {
       "label": "光界力滑板",
       "value": "4109 金币 · 自发光纯白 · 全能力+无限跳跃"
@@ -36,6 +40,14 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v16",
+      "date": "2027-01-01",
+      "items": [
+        "「我的账号」页头像与跑酷中左侧头像统一换为白发少女头像（整个头像图集已替换）",
+        "其余与 v15 一致：杰克原版脸、光界力滑板自发光、无限跳跃、永久不死、金币钥匙只增不减、滑板变窄、满幅涂鸦"
+      ]
+    },
     {
       "version": "v15",
       "date": "2027-01-01",
