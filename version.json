@@ -1,22 +1,22 @@
 {
   "name": "原地跑酷",
-  "version": "v20",
+  "version": "v21",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
   "package": "com.Genshin.surf.Zhuniu",
   "date": "2027-01-01",
-  "size": "55.9 MB",
+  "size": "56.1 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/BeVCLJ6T8M",
+    "primary": "https://aka.doubaocdn.com/s/VhBWGQVxeH",
     "backup": "https://aka.doubaocdn.com/s/6m80VfgABb",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
     {
       "label": "兑换码",
-      "value": "输入「猪妞牛逼六六六」→ 10 亿金币 + 全角色材料"
+      "value": "输入「猪妞牛逼六六六」→ 炫彩获奖界面 + 10 亿金币 + 全角色"
     },
     {
       "label": "光界力滑板",
@@ -40,6 +40,15 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v21",
+      "date": "2027-01-01",
+      "items": [
+        "列车涂鸦重做：改成原生 512×256 尺寸、原字节结构写入，进游戏必出红轿子涂鸦（不再是原版）",
+        "兑换码「猪妞牛逼六六六」：输入后弹出获奖界面（炫彩条纹背景 + 角色/滑板旋转 + 金币数值滚动），不再只弹一句“兑换成功”",
+        "修复「系统检测到非法数值，无法上传分数!」：取消金币/钥匙超标的反作弊拦截，现在结算可以正常上传分数"
+      ]
+    },
     {
       "version": "v20",
       "date": "2027-01-01",
