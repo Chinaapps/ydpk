@@ -1,6 +1,6 @@
 {
   "name": "原地跑酷",
-  "version": "v25",
+  "version": "v26",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
@@ -9,8 +9,8 @@
   "size": "57.3 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/CfKt6pZEbV",
-    "backup": "https://aka.doubaocdn.com/s/g8QDAbdeOu",
+    "primary": "https://aka.doubaocdn.com/s/hgDqj4P0hS",
+    "backup": "https://aka.doubaocdn.com/s/CfKt6pZEbV",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
@@ -40,6 +40,16 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v26",
+      "date": "2027-01-01",
+      "items": [
+        "版本号改为 26.0.0（版本代码 26000，高于原版 2682，可以直接覆盖安装，不用卸载）",
+        "修掉「换衣服就花」：小黑/琪琪的第 2、3 套服装原本加载的是原版 256px 贴图，和现在的模型 UV 对不上；已让 3 套服装全部走同一张图集",
+        "全球版本串同步改为 26.0.0（游戏内部记录的原版 2.68.0 也改掉）",
+        "体积不变 57.3 MB"
+      ]
+    },
     {
       "version": "v25",
       "date": "2027-01-01",
