@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#f4f6f9"/>
+  <!-- 铁轨 -->
+  <rect y="470" width="640" height="170" fill="#dfe3ea"/>
+  <g stroke="#b9c0cc" stroke-width="10"><line x1="0" y1="540" x2="640" y2="540"/><line x1="0" y1="600" x2="640" y2="600"/></g>
+  <!-- 两列并排列车 -->
+  <rect x="0" y="60" width="268" height="430" rx="18" fill="#2f80d8"/>
+  <rect x="18" y="90" width="232" height="120" rx="14" fill="#bfe0ff"/>
+  <rect x="18" y="240" width="232" height="120" rx="14" fill="#bfe0ff"/>
+  <rect x="0" y="60" width="268" height="430" rx="18" fill="none" stroke="#1b5aa0" stroke-width="8"/>
+  <rect x="372" y="60" width="268" height="430" rx="18" fill="#e85d5d"/>
+  <rect x="390" y="90" width="232" height="120" rx="14" fill="#ffd9d9"/>
+  <rect x="390" y="240" width="232" height="120" rx="14" fill="#ffd9d9"/>
+  <rect x="372" y="60" width="268" height="430" rx="18" fill="none" stroke="#a63232" stroke-width="8"/>
+  <!-- 缝隙 -->
+  <rect x="268" y="60" width="104" height="430" fill="#f4f6f9" opacity=".85"/>
+  <!-- 变窄的角色 + 滑板 -->
+  <g transform="translate(320 300)">
+    <rect x="-34" y="120" width="68" height="18" rx="9" fill="#0f1115"/>
+    <path d="M0 10 q22 0 26 30 l8 80 h-68 l8 -80 q4 -30 26 -30 Z" fill="#FFB84D" stroke="#d97a12" stroke-width="5"/>
+    <circle cx="0" cy="-10" r="19" fill="#E8B27F" stroke="#b8794a" stroke-width="4"/>
+    <rect x="-30" y="-34" width="60" height="14" rx="7" fill="#e23b3b"/>
+  </g>
+  <!-- 箭头 -->
+  <path d="M320 560 v-40" stroke="#0f1115" stroke-width="10" stroke-linecap="round"/>
+  <path d="M300 535 l20 -30 l20 30" fill="none" stroke="#0f1115" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="52" text-anchor="middle" font-size="34" font-weight="800" fill="#0f1115" font-family="sans-serif">滑板变窄 0.35× · 钻列车缝隙</text>
+</svg>

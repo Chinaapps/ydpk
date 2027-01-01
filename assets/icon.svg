@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE066"/><stop offset="1" stop-color="#FF8A3C"/>
+    </linearGradient>
+    <linearGradient id="can" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f8cff"/><stop offset="1" stop-color="#1461d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- 仓鼠身体/头 -->
+  <ellipse cx="310" cy="300" rx="150" ry="140" fill="#E9A65A"/>
+  <ellipse cx="310" cy="330" rx="120" ry="112" fill="#FFF4E2"/>
+  <ellipse cx="215" cy="205" rx="40" ry="46" fill="#D98F42"/>
+  <ellipse cx="415" cy="205" rx="40" ry="46" fill="#D98F42"/>
+  <ellipse cx="215" cy="208" rx="22" ry="27" fill="#F6B9A8"/>
+  <ellipse cx="415" cy="208" rx="22" ry="27" fill="#F6B9A8"/>
+  <!-- 眼睛 -->
+  <circle cx="258" cy="292" r="19" fill="#1d1d1f"/>
+  <circle cx="366" cy="292" r="19" fill="#1d1d1f"/>
+  <circle cx="252" cy="285" r="6" fill="#fff"/>
+  <circle cx="360" cy="285" r="6" fill="#fff"/>
+  <!-- 鼻子嘴 -->
+  <ellipse cx="312" cy="352" rx="16" ry="12" fill="#F08A8A"/>
+  <path d="M312 364 q0 34 40 30 q22 -4 22 -22 q0 -14 -20 -18 Z" fill="#fff" stroke="#c96a6a" stroke-width="5"/>
+  <path d="M332 364 q0 30 26 28" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="318" cy="404" rx="26" ry="18" fill="#7a2e2e"/>
+  <ellipse cx="318" cy="410" rx="16" ry="9" fill="#ff9aa2"/>
+  <!-- 腮红 -->
+  <ellipse cx="212" cy="356" rx="24" ry="13" fill="#FFB3A1" opacity=".7"/>
+  <ellipse cx="412" cy="356" rx="24" ry="13" fill="#FFB3A1" opacity=".7"/>
+  <!-- 喷漆罐 -->
+  <rect x="60" y="250" width="120" height="170" rx="22" fill="url(#can)" stroke="#0f3d91" stroke-width="6"/>
+  <rect x="82" y="196" width="76" height="46" rx="16" fill="#FFD23F" stroke="#b98a00" stroke-width="6"/>
+  <rect x="108" y="160" width="24" height="44" rx="8" fill="#9aa0a8"/>
+  <circle cx="120" cy="152" r="14" fill="#6b7280"/>
+  <ellipse cx="120" cy="330" rx="42" ry="34" fill="#c9f26b" stroke="#5c9a00" stroke-width="5"/>
+  <text x="120" y="340" text-anchor="middle" font-size="26" font-weight="800" fill="#1c3b00" font-family="sans-serif">跑酷</text>
+  <!-- 顶部文字 -->
+  <text x="256" y="92" text-anchor="middle" font-size="76" font-weight="900" fill="#ffffff" stroke="#c9410c" stroke-width="12" paint-order="stroke" font-family="sans-serif" letter-spacing="4">原地跑酷</text>
+</svg>

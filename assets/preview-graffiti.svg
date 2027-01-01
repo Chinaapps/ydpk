@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <rect width="640" height="640" fill="#7d1f1f"/>
+  <!-- 帷幔 -->
+  <path d="M0 0 H640 V90 Q560 150 480 90 Q400 150 320 90 Q240 150 160 90 Q80 150 0 90 Z" fill="#a52a2a"/>
+  <!-- 地面 -->
+  <rect y="520" width="640" height="120" fill="#c9a27a"/>
+  <rect y="520" width="640" height="14" fill="#8a5a34"/>
+  <!-- 红轿子 -->
+  <rect x="190" y="230" width="260" height="290" rx="10" fill="#c62828" stroke="#7f1414" stroke-width="8"/>
+  <path d="M170 230 L320 130 L470 230 Z" fill="#e53935" stroke="#7f1414" stroke-width="8"/>
+  <path d="M320 130 L320 80" stroke="#ffd54f" stroke-width="10"/>
+  <circle cx="320" cy="72" r="18" fill="#ffd54f"/>
+  <rect x="235" y="285" width="170" height="200" rx="8" fill="#ef5350" stroke="#8e1c1c" stroke-width="6"/>
+  <rect x="235" y="390" width="170" height="12" fill="#ffd54f"/>
+  <!-- 灯笼 -->
+  <ellipse cx="110" cy="230" rx="34" ry="46" fill="#ff5252" stroke="#7f1414" stroke-width="6"/>
+  <rect x="104" y="176" width="12" height="18" fill="#ffd54f"/>
+  <rect x="104" y="274" width="12" height="16" fill="#ffd54f"/>
+  <ellipse cx="530" cy="230" rx="34" ry="46" fill="#ff5252" stroke="#7f1414" stroke-width="6"/>
+  <rect x="524" y="176" width="12" height="18" fill="#ffd54f"/>
+  <rect x="524" y="274" width="12" height="16" fill="#ffd54f"/>
+  <!-- 抬轿人剪影 -->
+  <g fill="#3a1c1c">
+    <circle cx="120" cy="470" r="26"/><rect x="94" y="496" width="52" height="90" rx="14"/>
+    <circle cx="520" cy="470" r="26"/><rect x="494" y="496" width="52" height="90" rx="14"/>
+  </g>
+  <text x="320" y="60" text-anchor="middle" font-size="34" font-weight="800" fill="#fff" font-family="sans-serif">红轿子涂鸦 · 满幅无黑边</text>
+</svg>

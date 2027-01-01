@@ -1,0 +1,40 @@
+{
+  "name": "原地跑酷",
+  "version": "v9",
+  "baseGame": "地铁跑酷 2.68.0 (com.idreamsky.subwaysurf.google)",
+  "date": "2027-01-01",
+  "size": "57.6 MB",
+  "android": "4.0+",
+  "downloads": {
+    "primary": "https://aka.doubaocdn.com/s/BjsDKd58F6",
+    "backup": "https://aka.doubaocdn.com/s/BvC2i6EBWI"
+  },
+  "changelog": [
+    {
+      "version": "v9",
+      "date": "2027-01-01",
+      "items": [
+        "修复开始游戏时闪退（补丁代码移回可执行代码段）",
+        "新增滑板模式左右变窄，能穿过列车与列车的缝隙",
+        "保留不死、金币钥匙只增不减、科比脸、涂鸦满幅"
+      ]
+    },
+    {
+      "version": "v7",
+      "date": "2026-12-31",
+      "items": [
+        "修正脸部贴图融合，科比脸自然不恐怖",
+        "列车涂鸦铺满无边框",
+        "金币 / 钥匙不减反增，购买检查放开"
+      ]
+    },
+    {
+      "version": "v4",
+      "date": "2026-12-31",
+      "items": [
+        "关闭死亡判定，永久不死",
+        "全包改名字「原地跑酷」并换图标"
+      ]
+    }
+  ]
+}
