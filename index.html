@@ -3,120 +3,356 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#ffffff">
-<title>原地跑酷 官方下载</title>
-<meta name="description" content="原地跑酷（地铁跑酷魔改版）官方下载：永久不死、金币钥匙只增不减、滑板变窄钻车缝、科比脸杰克、满幅涂鸦列车。">
-<meta name="keywords" content="原地跑酷,原地跑酷官网,原地跑酷下载,地铁跑酷魔改">
-<link rel="icon" href="assets/icon.svg">
+<meta name="theme-color" content="#070a12">
+<title>原地跑酷 · 官方下载 | 永远不死的跑酷</title>
+<meta name="description" content="原地跑酷（地铁跑酷 2.68.0 深度魔改）官方下载站：永久不死、金币钥匙只增不减、滑板变窄 0.35 倍钻列车缝隙、科比脸杰克、红轿子满幅涂鸦，招牌主角猪妞。">
+<meta name="keywords" content="原地跑酷,原地跑酷官网,原地跑酷下载,地铁跑酷魔改,猪妞">
+<meta property="og:title" content="原地跑酷 · 官方下载">
+<meta property="og:description" content="永远不死的跑酷，一口气跑到底。">
+<meta property="og:image" content="assets/icon.png">
+<link rel="icon" type="image/png" href="assets/icon.png">
 <link rel="stylesheet" href="style.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
-<main class="page">
+<!-- 背景层 -->
+<div class="backdrop" aria-hidden="true">
+  <div class="aurora aurora-a"></div>
+  <div class="aurora aurora-b"></div>
+  <div class="aurora aurora-c"></div>
+  <div class="grid-lines"></div>
+  <div class="noise"></div>
+</div>
+
+<!-- 顶部导航 -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="原地跑酷 首页">
+      <img class="brand-icon" src="assets/icon.png" alt="猪妞图标" width="36" height="36">
+      <span class="brand-text">原地跑酷<em>· 猪妞</em></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#features">魔改特性</a>
+      <a href="#shots">实机贴图</a>
+      <a href="#download">下载安装</a>
+      <a href="#changelog">更新日志</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <a class="nav-cta" id="navDownload" href="https://aka.doubaocdn.com/s/BjsDKd58F6" rel="noopener">下载 APK</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开菜单" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
   <!-- ===================== 首屏 ===================== -->
-  <section class="hero">
-    <img class="app-icon" src="assets/icon.svg" alt="原地跑酷图标" width="112" height="112">
-    <h1 class="title" aria-label="原地跑酷"><span id="titleText">原地跑酷</span><span class="caret"></span></h1>
-    <p class="subtitle" aria-label="永远不死的跑酷，一口气跑到底"><span id="subText">永远不死的跑酷，一口气跑到底</span><span class="caret"></span></p>
+  <section class="hero" id="top">
+    <div class="hero-copy">
+      <div class="eyebrow reveal">
+        <span class="pulse-dot"></span>
+        已发布 <b id="heroVer">v9</b>
+        <span class="sep">/</span>
+        <span id="heroDate">2027-01-01</span>
+      </div>
 
-    <div class="version-line" id="versionLine">
-      <span class="v-badge" id="verBadge">v9</span>
-      <span class="v-item" id="verDate">更新于 2027-01-01</span>
-      <span class="v-item" id="verSize">57.6 MB</span>
-      <span class="v-item" id="verAndroid">Android 4.0+</span>
+      <h1 class="hero-title reveal">
+        <span class="title-main">原地跑酷</span>
+        <span class="title-sub">永远不死的跑酷，<br><span class="grad-text">一口气跑到底</span></span>
+      </h1>
+
+      <p class="hero-lead reveal">
+        基于《地铁跑酷》2.68.0 深度魔改：死亡判定直接关闭，金币钥匙只增不减，踩上滑板模型缩到 0.35 倍宽直接钻过列车缝隙，杰克换上照片脸，开场涂鸦满幅无黑边——招牌主角是 <strong>猪妞</strong>。
+      </p>
+
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary" id="btnDownload" href="https://aka.doubaocdn.com/s/BjsDKd58F6" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
+          立即下载
+          <span class="btn-tag" id="btnSize">57.6 MB</span>
+        </a>
+        <button class="btn btn-ghost" id="btnBackup" type="button" aria-haspopup="dialog" aria-controls="backupModal">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4"/></svg>
+          备用下载
+        </button>
+      </div>
+
+      <ul class="hero-meta reveal" aria-label="版本信息">
+        <li><b id="metaSize">57.6 MB</b><span>安装包</span></li>
+        <li><b id="metaAndroid">Android 4.0+</b><span>系统要求</span></li>
+        <li><b>0 次</b><span>死亡判定</span></li>
+        <li><b>0.35×</b><span>滑板宽度</span></li>
+      </ul>
     </div>
 
-    <div class="actions">
-      <a class="btn btn-primary" id="btnDownload" href="https://aka.doubaocdn.com/s/BjsDKd58F6" rel="noopener">立即下载</a>
-      <button type="button" class="btn btn-secondary" id="btnBackup" aria-haspopup="dialog" aria-controls="backupModal">备用下载</button>
+    <!-- 互动演示：无限跑酷小游戏 -->
+    <div class="hero-visual reveal">
+      <div class="phone" id="heroPhone">
+        <div class="phone-bar"><span></span><span></span><span></span></div>
+        <div class="game-wrap">
+          <canvas id="gameCanvas" aria-label="原地跑酷互动演示：点击或按空格跳跃"></canvas>
+          <div class="game-hud">
+            <div class="hud-item"><span>分数</span><b id="hudScore">0</b></div>
+            <div class="hud-item"><span>金币</span><b id="hudCoins">0</b></div>
+            <div class="hud-badge" id="hudMode">无敌 · 滑板 0.35×</div>
+          </div>
+          <div class="game-hint" id="gameHint">点击 / 按空格跳跃</div>
+        </div>
+        <div class="phone-glow"></div>
+      </div>
+      <div class="float-card float-a">
+        <span class="float-icon">🛡️</span>
+        <div><b>永久不死</b><small>撞到什么都不会死</small></div>
+      </div>
+      <div class="float-card float-b">
+        <span class="float-icon">🪙</span>
+        <div><b>金币 +∞</b><small>花多少，加多少</small></div>
+      </div>
     </div>
-    <p class="hint">最稳线路：<a id="btnDownload2" href="https://aka.doubaocdn.com/s/BjsDKd58F6" rel="noopener">点击下载安装包</a></p>
   </section>
 
-  <!-- ===================== 功能 ===================== -->
+  <!-- 跑马灯 -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>永久不死</span><i>◆</i><span>金币钥匙只增不减</span><i>◆</i><span>滑板 0.35× 钻车缝</span><i>◆</i><span>科比脸杰克</span><i>◆</i><span>红轿子满幅涂鸦</span><i>◆</i><span>猪妞主角</span><i>◆</i>
+      <span>永久不死</span><i>◆</i><span>金币钥匙只增不减</span><i>◆</i><span>滑板 0.35× 钻车缝</span><i>◆</i><span>科比脸杰克</span><i>◆</i><span>红轿子满幅涂鸦</span><i>◆</i><span>猪妞主角</span><i>◆</i>
+    </div>
+  </div>
+
+  <!-- ===================== 魔改特性 ===================== -->
   <section class="section" id="features">
-    <h2 class="sec-title">魔改内容</h2>
-    <div class="grid">
-      <article class="card">
+    <header class="sec-head reveal">
+      <span class="sec-eyebrow">MOD FEATURES</span>
+      <h2 class="sec-title">六大魔改，<span class="grad-text">每一刀都在爽点上</span></h2>
+      <p class="sec-desc">原版机制能改的都改了，没改的一律保持原样。</p>
+    </header>
+
+    <div class="bento">
+      <article class="feature-card card-lg spotlight reveal">
+        <div class="fc-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+        </div>
         <h3>永久不死</h3>
-        <p>碰到列车、栅栏、路障统统不算数，死亡判定直接关闭，怎么撞都不会死。</p>
+        <p>死亡判定直接置空。撞列车、撞路障、掉下轨道统统不算数，怎么折腾都不会结束对局。</p>
+        <div class="fc-visual vis-immortal">
+          <span class="lv">Lv. ∞</span>
+          <div class="hp-bar"><i></i></div>
+          <span class="tiny">无敌状态 · 已锁定</span>
+        </div>
       </article>
-      <article class="card">
+
+      <article class="feature-card spotlight reveal">
+        <div class="fc-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10.5h4M9.5 14h4"/></svg>
+        </div>
         <h3>金币钥匙只增不减</h3>
-        <p>从 0 开始也能正常买，花钱等于加钱，买多少就多多少。</p>
+        <p>从 0 起步也能正常买，买多少等于加多少；钥匙同理，花出去的数字原样加回来。</p>
       </article>
-      <article class="card">
-        <h3>滑板变窄钻车缝</h3>
-        <p>踩上滑板模型与碰撞体一起缩到 35%，列车与列车之间的缝隙也能直接钻过去。</p>
+
+      <article class="feature-card spotlight reveal">
+        <div class="fc-icon">
+          <svg viewBox="0 0 24 24"><path d="M4 17 9 7l5 10 2-4 4 2"/><path d="M3 20h18"/></svg>
+        </div>
+        <h3>滑板变窄 · 钻车缝</h3>
+        <p>踩上滑板时人物模型与碰撞体一起缩到 0.35 倍宽，列车与列车之间的缝隙直接穿过去；滑板结束自动恢复。</p>
       </article>
-      <article class="card">
-        <h3>换脸杰克</h3>
-        <p>保留原版杰克造型，只替换脸部贴图，眼神眉毛嘴巴原样保留，自然不渗人。</p>
+
+      <article class="feature-card spotlight reveal">
+        <div class="fc-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c1.2 1.2 5.8 1.2 7 0M9 9.5h.01M15 9.5h.01"/></svg>
+        </div>
+        <h3>科比脸杰克</h3>
+        <p>保留杰克原版模型，只替换脸部贴图，五官与原版表情自然贴合，不裂脸不渗人。</p>
       </article>
-      <article class="card">
+
+      <article class="feature-card spotlight reveal">
+        <div class="fc-icon">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M3 9h18M7 20h10"/></svg>
+        </div>
         <h3>满幅涂鸦列车</h3>
-        <p>红轿子涂鸦上下黑边去掉，整节车厢铺满，不再有透明边框。</p>
+        <p>开场红轿子涂鸦去掉上下透明边，画面放大铺满整个车体，再也不会上下漏出边框。</p>
       </article>
-      <article class="card">
-        <h3>改名换图标</h3>
-        <p>应用名、包内所有字符串改成「原地跑酷」，图标换成仓鼠喷漆罐。</p>
+
+      <article class="feature-card card-full spotlight reveal">
+        <div class="fc-icon">
+          <svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg>
+        </div>
+        <h3>改名换图标 · 猪妞当主角</h3>
+        <p>应用名与包内所有字符串统一改成「原地跑酷」，启动图与图标换成举着喷漆罐的猪妞，桌面上一眼认出来。</p>
+        <div class="fc-visual vis-mascot">
+          <img src="assets/icon.png" alt="猪妞图标" width="96" height="96" loading="lazy">
+          <div>
+            <b>猪妞</b>
+            <span>原地跑酷招牌主角</span>
+          </div>
+        </div>
       </article>
     </div>
   </section>
 
-  <!-- ===================== 预览 ===================== -->
-  <section class="section" id="preview">
-    <h2 class="sec-title">游戏截图</h2>
-    <div class="shots">
-      <figure class="shot">
-        <img src="assets/preview-narrow.svg" alt="滑板变窄穿过列车缝隙示意" loading="lazy">
-        <figcaption>滑板变窄 0.35× · 钻列车缝隙</figcaption>
+  <!-- ===================== 改前 / 改后 对比 ===================== -->
+  <section class="section compare-sec" id="compare">
+    <header class="sec-head reveal">
+      <span class="sec-eyebrow">BEFORE / AFTER</span>
+      <h2 class="sec-title">一键切换，看看改了<span class="grad-text">什么</span></h2>
+      <p class="sec-desc">左边是原版，右边是原地跑酷——点一下开关。</p>
+      <button type="button" class="switch" id="compareSwitch" role="switch" aria-checked="true" aria-label="切换原版与原地跑酷">
+        <span class="switch-knob"></span>
+        <span class="switch-label label-off">原版</span>
+        <span class="switch-label label-on">原地跑酷</span>
+      </button>
+    </header>
+
+    <div class="compare-grid" id="compareGrid">
+      <div class="compare-row reveal"><span>死亡判定</span><b data-off="开启 · 撞到就结束" data-on="已关闭 · 永远不死">已关闭 · 永远不死</b></div>
+      <div class="compare-row reveal"><span>金币 / 钥匙</span><b data-off="正常扣除" data-on="只增不减 · 买多少加多少">只增不减 · 买多少加多少</b></div>
+      <div class="compare-row reveal"><span>滑板宽度</span><b data-off="100% 正常宽度" data-on="35% 宽度 · 可钻列车缝隙">35% 宽度 · 可钻列车缝隙</b></div>
+      <div class="compare-row reveal"><span>列车涂鸦</span><b data-off="上下有透明边框" data-on="满幅铺满 · 无边框">满幅铺满 · 无边框</b></div>
+      <div class="compare-row reveal"><span>杰克脸部</span><b data-off="原版卡通脸" data-on="照片脸贴图 · 自然融合">照片脸贴图 · 自然融合</b></div>
+      <div class="compare-row reveal"><span>名字与图标</span><b data-off="地铁跑酷 · 原图标" data-on="原地跑酷 · 猪妞图标">原地跑酷 · 猪妞图标</b></div>
+    </div>
+  </section>
+
+  <!-- ===================== 实机贴图 ===================== -->
+  <section class="section" id="shots">
+    <header class="sec-head reveal">
+      <span class="sec-eyebrow">IN-GAME TEXTURES</span>
+      <h2 class="sec-title">实机贴图，<span class="grad-text">不是示意图</span></h2>
+      <p class="sec-desc">全部来自 v9 安装包内的真实贴图，点击可以放大查看。</p>
+    </header>
+    <div class="gallery">
+      <figure class="shot shot-wide reveal" data-caption="红轿子涂鸦 · 满幅铺满车体，上下无透明边框">
+        <img src="assets/graffiti.png" alt="红轿子满幅涂鸦列车贴图" loading="lazy">
+        <figcaption><b>红轿子涂鸦</b><span>满幅 · 去透明边框</span></figcaption>
       </figure>
-      <figure class="shot">
-        <img src="assets/preview-face.svg" alt="杰克换脸贴图" loading="lazy">
-        <figcaption>杰克 · 照片脸贴图</figcaption>
+      <figure class="shot reveal" data-caption="杰克换脸 · 保留原版模型与表情，只替换脸部贴图">
+        <img src="assets/face.png" alt="杰克照片脸贴图渲染" loading="lazy">
+        <figcaption><b>杰克换脸</b><span>照片脸贴图</span></figcaption>
       </figure>
-      <figure class="shot">
-        <img src="assets/preview-graffiti.svg" alt="红轿子涂鸦满幅列车" loading="lazy">
-        <figcaption>红轿子涂鸦 · 满幅无黑边</figcaption>
+      <figure class="shot reveal" data-caption="金币两面贴图 · 猪妞与白发少女同框">
+        <img src="assets/coin.png" alt="金币正反面贴图" loading="lazy">
+        <figcaption><b>金币贴图</b><span>正反两面</span></figcaption>
       </figure>
+      <figure class="shot shot-icon reveal" data-caption="猪妞 · 原地跑酷招牌主角与桌面图标">
+        <img src="assets/icon.png" alt="原地跑酷猪妞图标" loading="lazy">
+        <figcaption><b>猪妞</b><span>桌面图标</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================== 下载 ===================== -->
+  <section class="section" id="download">
+    <header class="sec-head reveal">
+      <span class="sec-eyebrow">DOWNLOAD</span>
+      <h2 class="sec-title">装好就能<span class="grad-text">一直跑</span></h2>
+      <p class="sec-desc">安卓手机直接安装；第一次装建议先卸载旧版再装。</p>
+    </header>
+
+    <div class="download-panel reveal">
+      <div class="dp-info">
+        <div class="dp-top">
+          <img src="assets/icon.png" alt="原地跑酷图标" width="64" height="64">
+          <div>
+            <h3>原地跑酷 <span class="v-pill" id="verBadge">v9</span></h3>
+            <p id="baseGame">地铁跑酷 2.68.0（乐逗版）</p>
+          </div>
+        </div>
+        <dl class="dp-meta">
+          <div><dt>更新日期</dt><dd id="verDate">2027-01-01</dd></div>
+          <div><dt>安装包大小</dt><dd id="verSize">57.6 MB</dd></div>
+          <div><dt>系统要求</dt><dd id="verAndroid">Android 4.0+</dd></div>
+          <div><dt>包名</dt><dd class="mono" id="verPkg">com.idreamsky.subwaysurf.google</dd></div>
+        </dl>
+        <ul class="dp-highlights" id="highlightList">
+          <li>死亡判定 · 已关闭</li>
+          <li>金币 / 钥匙 · 只增不减</li>
+          <li>滑板宽度 · 0.35×</li>
+          <li>涂鸦 · 满幅无边框</li>
+        </ul>
+      </div>
+
+      <div class="dp-action">
+        <a class="btn btn-primary btn-xl" id="btnDownloadMain" href="https://aka.doubaocdn.com/s/BjsDKd58F6" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
+          下载 <span id="dlFileName">原地跑酷_v9.apk</span>
+        </a>
+        <button class="btn btn-ghost btn-xl" id="btnBackup2" type="button" aria-haspopup="dialog" aria-controls="backupModal">
+          打不开？换线路下载
+        </button>
+        <ol class="install-steps">
+          <li><i>1</i><span>下载得到的 APK，点击安装（允许「安装未知来源应用」）。</span></li>
+          <li><i>2</i><span>若提示与旧版签名冲突，先卸载旧版再安装。</span></li>
+          <li><i>3</i><span>打开游戏即可开跑：不会死、花钱变加钱、滑板能钻车缝。</span></li>
+        </ol>
+      </div>
     </div>
   </section>
 
   <!-- ===================== 更新日志 ===================== -->
   <section class="section" id="changelog">
-    <h2 class="sec-title">更新日志</h2>
-    <div class="changelog" id="changelogList">
-      <div class="log">
-        <div class="log-head"><span class="log-ver">v9</span><span class="log-date">2027-01-01</span></div>
-        <ul>
-          <li>修复开始游戏时闪退（补丁代码移回可执行代码段）</li>
-          <li>新增滑板模式左右变窄，能穿过列车与列车的缝隙</li>
-          <li>保留不死、金币钥匙只增不减、科比脸、涂鸦满幅</li>
-        </ul>
-      </div>
-      <div class="log">
-        <div class="log-head"><span class="log-ver">v7</span><span class="log-date">2026-12-31</span></div>
-        <ul>
-          <li>修正脸部贴图融合，科比脸自然不恐怖</li>
-          <li>列车涂鸦铺满无边框</li>
-          <li>金币 / 钥匙不减反增，购买检查放开</li>
-        </ul>
-      </div>
-      <div class="log">
-        <div class="log-head"><span class="log-ver">v4</span><span class="log-date">2026-12-31</span></div>
-        <ul>
-          <li>关闭死亡判定，永久不死</li>
-          <li>全包改名字「原地跑酷」并换图标</li>
-        </ul>
-      </div>
+    <header class="sec-head reveal">
+      <span class="sec-eyebrow">CHANGELOG</span>
+      <h2 class="sec-title">更新<span class="grad-text">日志</span></h2>
+    </header>
+    <div class="timeline" id="changelogList">
+      <article class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-head"><span class="tl-ver">v9</span><time>2027-01-01</time></div>
+          <ul>
+            <li>修复开始游戏时闪退（补丁代码移回可执行代码段）</li>
+            <li>新增滑板模式左右变窄，能穿过列车与列车的缝隙</li>
+            <li>保留不死、金币钥匙只增不减、科比脸、涂鸦满幅</li>
+          </ul>
+        </div>
+      </article>
     </div>
   </section>
 
-  <footer class="footer">
-    <p>原地跑酷 · 仅供学习交流，请勿用于商业用途</p>
-    <p class="footer-sub">版本信息见 <code>version.json</code></p>
-  </footer>
+  <!-- ===================== FAQ ===================== -->
+  <section class="section" id="faq">
+    <header class="sec-head reveal">
+      <span class="sec-eyebrow">FAQ</span>
+      <h2 class="sec-title">常见<span class="grad-text">问题</span></h2>
+    </header>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">装的时候提示签名冲突怎么办？</button>
+        <div class="faq-a"><p>卸载手机上原来的《地铁跑酷》再安装；卸载会清掉旧存档，介意的话先记下原始进度。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">真的怎么撞都不会死吗？</button>
+        <div class="faq-a"><p>是的。死亡判定已经被清空，撞列车、路障、掉落都不会触发结束对局，可以一直跑。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">金币从 0 开始，买完反而变多？</button>
+        <div class="faq-a"><p>对。购买逻辑已从「扣钱」改成「加钱」：买 100 金币就加 100，从 0 开始照样能买。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">滑板钻车缝是怎么办到的？</button>
+        <div class="faq-a"><p>踩上滑板时，人物模型与碰撞体一起在左右方向缩到 0.35 倍宽，从两列火车之间挤过去；滑板结束、重开局自动恢复原宽度。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">官网和版本信息是怎么更新的？</button>
+        <div class="faq-a"><p>官网托管在 GitHub Pages（Chinaapps/ydpk），页面版本号、日期、下载链接、更新日志统一读取 version.json。游戏每次更新，都会同步重推 Pages 并更新 version.json 和 index.html。</p></div>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="assets/icon.png" alt="猪妞图标" width="40" height="40">
+      <div><b>原地跑酷</b><span>官方下载站 · 猪妞版</span></div>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/Chinaapps/ydpk" target="_blank" rel="noopener">GitHub 源码</a>
+      <a href="version.json" target="_blank" rel="noopener">version.json</a>
+    </div>
+    <p class="footer-note">仅供学习交流，请勿用于商业用途。官网版本 <span id="siteVer">2.0</span>。</p>
+  </div>
+</footer>
 
 <!-- ===================== 备用下载弹窗 ===================== -->
 <div class="modal" id="backupModal" role="dialog" aria-modal="true" aria-labelledby="backupModalTitle" hidden>
@@ -124,37 +360,93 @@
     <div class="modal-head">
       <div>
         <h2 class="modal-title" id="backupModalTitle">备用下载</h2>
-        <p class="modal-desc">主链接打不开时，换下面任意一条线路试试。</p>
+        <p class="modal-desc">主线路打不开，就换下面任意一条。</p>
       </div>
       <button type="button" class="modal-close" id="btnModalClose" aria-label="关闭弹窗">&times;</button>
     </div>
     <div class="opt-list">
-      <a class="opt" id="optPrimary" href="https://aka.doubaocdn.com/s/BjsDKd58F6" rel="noopener">
-        <span class="opt-main">
-          <strong>蓝奏线路 A</strong>
-          <span>原地跑酷_v9.apk</span>
-        </span>
+      <a class="opt" href="https://aka.doubaocdn.com/s/BjsDKd58F6" rel="noopener" data-link="primary">
+        <span class="opt-idx">A</span>
+        <span class="opt-main"><strong>主线路（推荐）</strong><span>原地跑酷_v9.apk</span></span>
         <span class="opt-go">前往</span>
       </a>
-      <a class="opt" id="optBackup" href="https://aka.doubaocdn.com/s/BvC2i6EBWI" rel="noopener">
-        <span class="opt-main">
-          <strong>线路 B（备用）</strong>
-          <span>原地跑酷_v9.apk</span>
-        </span>
+      <a class="opt" href="https://aka.doubaocdn.com/s/BvC2i6EBWI" rel="noopener" data-link="backup">
+        <span class="opt-idx">B</span>
+        <span class="opt-main"><strong>备用线路</strong><span>原地跑酷_v9.apk</span></span>
         <span class="opt-go">前往</span>
       </a>
-      <a class="opt" id="optRepo" href="https://github.com/Chinaapps/ydpk" rel="noopener">
-        <span class="opt-main">
-          <strong>GitHub 仓库</strong>
-          <span>Chinaapps/ydpk</span>
-        </span>
+      <a class="opt" href="https://github.com/Chinaapps/ydpk" target="_blank" rel="noopener" data-link="repo">
+        <span class="opt-idx">C</span>
+        <span class="opt-main"><strong>GitHub 仓库</strong><span>Chinaapps/ydpk</span></span>
         <span class="opt-go">前往</span>
       </a>
     </div>
   </div>
 </div>
 
+<!-- 图片灯箱 -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片预览" hidden>
+  <button type="button" class="lightbox-close" id="lightboxClose" aria-label="关闭预览">&times;</button>
+  <figure class="lightbox-inner">
+    <img id="lightboxImg" src="" alt="">
+    <figcaption id="lightboxCap"></figcaption>
+  </figure>
+</div>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script id="versionFallback" type="application/json">
+{
+  "name": "原地跑酷",
+  "version": "v9",
+  "siteVersion": "2.0",
+  "mascot": "猪妞",
+  "baseGame": "地铁跑酷 2.68.0（乐逗版）",
+  "package": "com.idreamsky.subwaysurf.google",
+  "date": "2027-01-01",
+  "size": "57.6 MB",
+  "android": "4.0+",
+  "downloads": {
+    "primary": "https://aka.doubaocdn.com/s/BjsDKd58F6",
+    "backup": "https://aka.doubaocdn.com/s/BvC2i6EBWI",
+    "repo": "https://github.com/Chinaapps/ydpk"
+  },
+  "highlights": [
+    { "label": "死亡判定", "value": "已关闭" },
+    { "label": "金币 / 钥匙", "value": "只增不减" },
+    { "label": "滑板宽度", "value": "0.35×" },
+    { "label": "涂鸦", "value": "满幅无边框" }
+  ],
+  "changelog": [
+    {
+      "version": "v9",
+      "date": "2027-01-01",
+      "items": [
+        "修复开始游戏时闪退（补丁代码移回可执行代码段）",
+        "新增滑板模式左右变窄，能穿过列车与列车的缝隙",
+        "保留不死、金币钥匙只增不减、科比脸、涂鸦满幅"
+      ]
+    },
+    {
+      "version": "v7",
+      "date": "2026-12-31",
+      "items": [
+        "修正脸部贴图融合，科比脸自然不恐怖",
+        "列车涂鸦铺满无边框",
+        "金币 / 钥匙不减反增，购买检查放开"
+      ]
+    },
+    {
+      "version": "v4",
+      "date": "2026-12-31",
+      "items": [
+        "关闭死亡判定，永久不死",
+        "全包改名字「原地跑酷」并换上猪妞图标"
+      ]
+    }
+  ]
+}
+</script>
 <script src="script.js"></script>
 </body>
 </html>

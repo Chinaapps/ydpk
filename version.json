@@ -1,14 +1,24 @@
 {
   "name": "原地跑酷",
   "version": "v9",
-  "baseGame": "地铁跑酷 2.68.0 (com.idreamsky.subwaysurf.google)",
+  "siteVersion": "2.0",
+  "mascot": "猪妞",
+  "baseGame": "地铁跑酷 2.68.0（乐逗版）",
+  "package": "com.idreamsky.subwaysurf.google",
   "date": "2027-01-01",
   "size": "57.6 MB",
   "android": "4.0+",
   "downloads": {
     "primary": "https://aka.doubaocdn.com/s/BjsDKd58F6",
-    "backup": "https://aka.doubaocdn.com/s/BvC2i6EBWI"
+    "backup": "https://aka.doubaocdn.com/s/BvC2i6EBWI",
+    "repo": "https://github.com/Chinaapps/ydpk"
   },
+  "highlights": [
+    { "label": "死亡判定", "value": "已关闭" },
+    { "label": "金币 / 钥匙", "value": "只增不减" },
+    { "label": "滑板宽度", "value": "0.35×" },
+    { "label": "涂鸦", "value": "满幅无边框" }
+  ],
   "changelog": [
     {
       "version": "v9",
@@ -33,7 +43,7 @@
       "date": "2026-12-31",
       "items": [
         "关闭死亡判定，永久不死",
-        "全包改名字「原地跑酷」并换图标"
+        "全包改名字「原地跑酷」并换上猪妞图标"
       ]
     }
   ]
