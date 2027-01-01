@@ -1,16 +1,16 @@
 {
   "name": "原地跑酷",
-  "version": "v26",
+  "version": "v27",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
   "package": "com.Genshin.surf.Zhuniu",
   "date": "2027-01-01",
-  "size": "57.3 MB",
+  "size": "58.7 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/hgDqj4P0hS",
-    "backup": "https://aka.doubaocdn.com/s/CfKt6pZEbV",
+    "primary": "https://aka.doubaocdn.com/s/aDR86m2mAP",
+    "backup": "https://aka.doubaocdn.com/s/hgDqj4P0hS",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
@@ -40,6 +40,16 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v27",
+      "date": "2027-01-01",
+      "items": [
+        "角色改名：小黑 → 跑酷者，琪琪 → 七七（角色页/提示/收集品名字同步）",
+        "忍者角色模型换成久岐忍（PMX → 26 骨；4 张原贴图打进 1024 图集）；忍者的 3 套服装同样清掉原版多余部件并统一走新贴图",
+        "列车涂鸦修复：恢复成 v20 那版满幅方图（v21 之后被打回原版 512×256 宽图，一直没生效）",
+        "版本号 27.0.0 / 版本代码 27000，可直接覆盖安装"
+      ]
+    },
     {
       "version": "v26",
       "date": "2027-01-01",
