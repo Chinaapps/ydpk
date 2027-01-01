@@ -1,6 +1,6 @@
 {
   "name": "原地跑酷",
-  "version": "v13",
+  "version": "v14",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
@@ -9,18 +9,18 @@
   "size": "54.9 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/ckeYaYNIe8",
+    "primary": "https://aka.doubaocdn.com/s/0DLVzIA9AP",
     "backup": "https://aka.doubaocdn.com/s/6m80VfgABb",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
     {
       "label": "光界力滑板",
-      "value": "4109 金币 · 纯白发光 · 全能力+无限跳跃"
+      "value": "4109 金币 · 自发光纯白 · 全能力+无限跳跃"
     },
     {
-      "label": "死亡判定",
-      "value": "已关闭"
+      "label": "应用包名",
+      "value": "com.Genshin.surf.Zhuniu（可与原版共存）"
     },
     {
       "label": "金币 / 钥匙",
@@ -36,6 +36,15 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v14",
+      "date": "2027-01-01",
+      "items": [
+        "光界力滑板改成真正自发光：材质换到加法混合的发光 shader，纯白贴图 + 提亮 2 倍，不再是干白块",
+        "应用包名改为 com.Genshin.surf.Zhuniu，安装后可与原版《地铁跑酷》共存",
+        "保留 v13 的开始游戏修复、永久不死、金币钥匙只增不减、滑板变窄钻车缝、无限跳跃"
+      ]
+    },
     {
       "version": "v13",
       "date": "2027-01-01",
