@@ -1,6 +1,6 @@
 {
   "name": "原地跑酷",
-  "version": "v30",
+  "version": "v31",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
@@ -9,8 +9,8 @@
   "size": "74.4 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/P78JihBYRd",
-    "backup": "https://aka.doubaocdn.com/s/gulLNZjpFK",
+    "primary": "https://aka.doubaocdn.com/s/TIKhjnAtpj",
+    "backup": "https://aka.doubaocdn.com/s/Crv15Ci4dw",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
@@ -44,6 +44,16 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v31",
+      "date": "2027-01-02",
+      "items": [
+        "修复预览界面 / 跑酷结算界面里角色“头飞出去、被拉成一条长条”的问题：根因是 tag 槽位原版的「呼吸待机」动画把 Head_jnt 骨骼位置写成了偏移几米的错误数值（原版机器人头部是独立小网格，看不出来），现在已把这段动画的骨骼位置改回正常值，预览与结算界面的头都在原位、随呼吸正常抖动",
+        "桑多涅、达妮卡、莱欧斯利、瓦雷莎、夏洛蒂、哥伦比娅、荒泷一斗、魈、久岐忍全部保留 v30 修复（骨骼权重、夏洛蒂/哥伦比娅归位、瓦雷莎脚边大汉堡、隐藏原版谱架/兔子等道具）",
+        "保留强制刷新资源缓存补丁：装完新包启动即生效，不用手动清数据（保险起见仍可清一次）",
+        "版本号 31.0.0 / 版本代码 31000，可直接覆盖安装"
+      ]
+    },
     {
       "version": "v30",
       "date": "2027-01-02",
