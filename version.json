@@ -1,16 +1,16 @@
 {
   "name": "原地跑酷",
-  "version": "v29",
+  "version": "v30",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
   "package": "com.Genshin.surf.Zhuniu",
   "date": "2027-01-02",
-  "size": "74.8 MB",
+  "size": "74.4 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/5mWjm6umsS",
-    "backup": "https://aka.doubaocdn.com/s/rBZUkIhyKK",
+    "primary": "https://aka.doubaocdn.com/s/P78JihBYRd",
+    "backup": "https://aka.doubaocdn.com/s/gulLNZjpFK",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
@@ -19,20 +19,20 @@
       "value": "荒泷一斗 / 魈 / 莱欧斯利 / 桑多涅 / 达妮卡 / 哥伦比娅 / 夏洛蒂 / 瓦雷莎"
     },
     {
-      "label": "忍者改名",
-      "value": "久岐忍（骨骼已修复）"
+      "label": "瓦雷莎专属道具",
+      "value": "脚边大汉堡（模型包原版汉堡）"
     },
     {
-      "label": "骨骼错乱",
-      "value": "已修复 · 蒙皮权重逐顶点校验"
+      "label": "夏洛蒂 / 哥伦比娅",
+      "value": "装反已修复，各自归位"
+    },
+    {
+      "label": "资源缓存",
+      "value": "每次启动强制刷新，不再被旧缓存盖住"
     },
     {
       "label": "兑换码",
       "value": "输入「猪妞牛逼六六六」→ 炫彩获奖界面 + 10 亿金币 + 全角色"
-    },
-    {
-      "label": "光界力滑板",
-      "value": "4109 金币 · 自发光纯白 · 全能力+无限跳跃"
     },
     {
       "label": "滑板宽度 / 涂鸦",
@@ -44,6 +44,18 @@
     }
   ],
   "changelog": [
+    {
+      "version": "v30",
+      "date": "2027-01-02",
+      "items": [
+        "修复夏洛蒂与哥伦比娅两个角色装反的问题：现在「夏洛蒂」栏位是粉发记者夏洛蒂，「哥伦比娅」栏位是白发的少女哥伦比娅（模型与整套贴图都已对调归位）",
+        "瓦雷莎脚边的道具换回模型包里的「大汉堡」（多层汉堡塔，贴图已并入瓦雷莎图集，自动站立在脚边；原来的大厦已去掉）",
+        "隐藏夏洛蒂/哥伦比娅残留的原版道具：黑色谱架、乐谱、音符、兔子已不再出现",
+        "彻底解决「装了新版还是旧模型」：游戏启动时强制按 APK 内资源重建缓存（不再读取上次的缓存版本记录），以后每次安装新包开游戏就是最新模型，不用再手动清数据",
+        "保留 v29 的骨骼修复：8 个角色 + 久岐忍全部按正确蒙皮权重重写",
+        "版本号 30.0.0 / 版本代码 30000，可直接覆盖安装"
+      ]
+    },
     {
       "version": "v29",
       "date": "2027-01-02",
