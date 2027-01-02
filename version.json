@@ -1,22 +1,30 @@
 {
   "name": "原地跑酷",
-  "version": "v28",
+  "version": "v29",
   "siteVersion": "2.0",
   "mascot": "猪妞",
   "baseGame": "地铁跑酷 2.68.0（乐逗版）",
   "package": "com.Genshin.surf.Zhuniu",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "size": "74.8 MB",
   "android": "4.0+",
   "downloads": {
-    "primary": "https://aka.doubaocdn.com/s/bVk6BWzPVK",
-    "backup": "https://aka.doubaocdn.com/s/aDR86m2mAP",
+    "primary": "https://aka.doubaocdn.com/s/5mWjm6umsS",
+    "backup": "https://aka.doubaocdn.com/s/rBZUkIhyKK",
     "repo": "https://github.com/Chinaapps/ydpk"
   },
   "highlights": [
     {
       "label": "8 个新角色模型",
       "value": "荒泷一斗 / 魈 / 莱欧斯利 / 桑多涅 / 达妮卡 / 哥伦比娅 / 夏洛蒂 / 瓦雷莎"
+    },
+    {
+      "label": "忍者改名",
+      "value": "久岐忍（骨骼已修复）"
+    },
+    {
+      "label": "骨骼错乱",
+      "value": "已修复 · 蒙皮权重逐顶点校验"
     },
     {
       "label": "兑换码",
@@ -27,23 +35,28 @@
       "value": "4109 金币 · 自发光纯白 · 全能力+无限跳跃"
     },
     {
+      "label": "滑板宽度 / 涂鸦",
+      "value": "0.35× / 满幅无边框"
+    },
+    {
       "label": "应用包名",
       "value": "com.Genshin.surf.Zhuniu（可与原版共存）"
-    },
-    {
-      "label": "金币 / 钥匙",
-      "value": "只增不减（上限 10 亿）"
-    },
-    {
-      "label": "滑板宽度",
-      "value": "0.35×"
-    },
-    {
-      "label": "涂鸦",
-      "value": "满幅无边框（资源清单已修复，真正生效）"
     }
   ],
   "changelog": [
+    {
+      "version": "v29",
+      "date": "2027-01-02",
+      "items": [
+        "修复全部新角色「骨骼错乱 / 瘫成黑团 / 手臂拉成长线」：动作权重流编码方式不对，第 4 根骨骼权重多写了一份，导致蒙皮数据错位；现已按游戏权重格式重写 8 个角色 + 久岐忍的模型（每根骨骼权重逐顶点校验通过）",
+        "忍者正式改名「久岐忍」，选角页与角色名同步",
+        "桑多涅 / 达妮卡 / 夏洛蒂 / 瓦雷莎 / 莱欧斯利 头顶和脚边残留的原版道具已隐藏（金色船锚、粉色道具、大厦、兔子等）",
+        "瓦雷莎贴图从花屏的压缩格式改成标准 RGBA，不再绿块花屏",
+        "提示语「猜猜小牙仔的爸爸是」改为「猜猜瓦雷莎的爸爸是」",
+        "⚠️ 从 v28 升级：装好 v29 后先清一次应用数据（或删掉 Android/data/com.Genshin.surf.Zhuniu/files/AssetBundles），否则手机里缓存的旧模型还会盖住新版",
+        "版本号 29.0.0 / 版本代码 29000，可直接覆盖安装"
+      ]
+    },
     {
       "version": "v28",
       "date": "2027-01-01",
